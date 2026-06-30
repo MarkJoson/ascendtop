@@ -1,6 +1,9 @@
 include README.md
 include ascendtop.py
 exclude ascendtop
+exclude .env
+exclude .gitignore
+prune .github
 prune __pycache__
 prune dist
 prune build
