@@ -1,0 +1,7 @@
+include README.md
+include ascendtop.py
+exclude ascendtop
+prune __pycache__
+prune dist
+prune build
+prune *.egg-info
